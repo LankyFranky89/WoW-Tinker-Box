@@ -1,6 +1,6 @@
 {
   "name": "Frank's Pack",
-  "updated": "2026-11-28T10:17:45+00:00",
+  "updated": "2026-11-28T18:19:31+00:00",
   "addons": [
     {
       "repo": "LankyFranky89/AuraForge",
@@ -10,6 +10,15 @@
       "tag": "v1.1.0",
       "beta": false,
       "url": "https://github.com/LankyFranky89/AuraForge/releases/download/v1.1.0/AuraForge-1.1.0-forever.zip"
+    },
+    {
+      "repo": "LankyFranky89/BinderGrinder",
+      "folder": "BinderGrinder",
+      "title": "BinderGrinder",
+      "notes": "Shows clearly whether a crafted item is Bind on Pickup before you craft it.",
+      "tag": "v1.0",
+      "beta": false,
+      "url": "https://codeload.github.com/LankyFranky89/BinderGrinder/zip/3be2b28ee198c67dffc470122c9f358bd5187d4d"
     },
     {
       "repo": "LankyFranky89/CopyCat",
@@ -207,7 +216,7 @@
       "notes": "A cleaner loot browser: dungeons, raids, crafting, reputation, PvP and sets.",
       "tag": "v1.0.0",
       "beta": false,
-      "url": "https://codeload.github.com/LankyFranky89/Treasury/zip/dff1af4d31d1284a23400f5557a69a1118db1fae"
+      "url": "https://codeload.github.com/LankyFranky89/Treasury/zip/bc0ecdf37ce362a3c40fbedacd5e54e8e104ec26"
     },
     {
       "repo": "LankyFranky89/TrekTime",
