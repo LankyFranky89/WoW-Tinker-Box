@@ -1,6 +1,6 @@
 {
   "name": "Frank's Pack",
-  "updated": "2026-11-28T18:19:31+00:00",
+  "updated": "2026-12-05T17:43:53+00:00",
   "addons": [
     {
       "repo": "LankyFranky89/AuraForge",
@@ -12,13 +12,13 @@
       "url": "https://github.com/LankyFranky89/AuraForge/releases/download/v1.1.0/AuraForge-1.1.0-forever.zip"
     },
     {
-      "repo": "LankyFranky89/BinderGrinder",
-      "folder": "BinderGrinder",
-      "title": "BinderGrinder",
+      "repo": "LankyFranky89/Bopinion",
+      "folder": "Bopinion",
+      "title": "Bopinion",
       "notes": "Shows clearly whether a crafted item is Bind on Pickup before you craft it.",
       "tag": "v1.0",
       "beta": false,
-      "url": "https://codeload.github.com/LankyFranky89/BinderGrinder/zip/3be2b28ee198c67dffc470122c9f358bd5187d4d"
+      "url": "https://codeload.github.com/LankyFranky89/Bopinion/zip/03bc738a4580df5813e924453793c709a96f44c1"
     },
     {
       "repo": "LankyFranky89/CopyCat",
