@@ -1,6 +1,6 @@
 {
   "name": "Frank's Pack",
-  "updated": "2026-12-08T01:54:28+00:00",
+  "updated": "2026-12-08T23:41:52+00:00",
   "addons": [
     {
       "repo": "LankyFranky89/AuraForge",
@@ -97,9 +97,9 @@
       "folder": "ObjectiveForever",
       "title": "Objective Forever",
       "notes": "Replaces the default quest tracker: your quests, tracked recipes with reagent counts and - with QuestMates - your party's quests.",
-      "tag": "v1.0.3",
+      "tag": "v1.0.4",
       "beta": false,
-      "url": "https://github.com/LankyFranky89/ObjectiveForever/releases/download/v1.0.3/ObjectiveForever-1.0.3-forever.zip"
+      "url": "https://github.com/LankyFranky89/ObjectiveForever/releases/download/v1.0.4/ObjectiveForever-1.0.4-forever.zip"
     },
     {
       "repo": "LankyFranky89/Parley",
