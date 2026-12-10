@@ -1,6 +1,6 @@
 {
   "name": "Frank's Pack",
-  "updated": "2026-12-08T23:41:52+00:00",
+  "updated": "2026-12-10T10:57:51+00:00",
   "addons": [
     {
       "repo": "LankyFranky89/AuraForge",
@@ -43,9 +43,9 @@
       "folder": "FiresideForever",
       "title": "Fireside Forever",
       "notes": "Preview campfire buffs before you sit, and see which camp objects you can craft. /fs",
-      "tag": "v1.4.0-beta",
-      "beta": true,
-      "url": "https://github.com/LankyFranky89/FiresideForever/releases/download/v1.4.0-beta/FiresideForever-1.4.0-beta-forever.zip"
+      "tag": "v1.4.1",
+      "beta": false,
+      "url": "https://github.com/LankyFranky89/FiresideForever/releases/download/v1.4.1/FiresideForever-1.4.1-forever.zip"
     },
     {
       "repo": "LankyFranky89/Forget-Me-Not-e-Forever",
