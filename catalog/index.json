@@ -1,6 +1,6 @@
 {
   "name": "Frank's Pack",
-  "updated": "2026-12-10T10:57:51+00:00",
+  "updated": "2026-12-11T04:02:38+00:00",
   "addons": [
     {
       "repo": "LankyFranky89/AuraForge",
@@ -43,18 +43,18 @@
       "folder": "FiresideForever",
       "title": "Fireside Forever",
       "notes": "Preview campfire buffs before you sit, and see which camp objects you can craft. /fs",
-      "tag": "v1.4.1",
+      "tag": "v1.4.2",
       "beta": false,
-      "url": "https://github.com/LankyFranky89/FiresideForever/releases/download/v1.4.1/FiresideForever-1.4.1-forever.zip"
+      "url": "https://github.com/LankyFranky89/FiresideForever/releases/download/v1.4.2/FiresideForever-1.4.2-forever.zip"
     },
     {
       "repo": "LankyFranky89/Forget-Me-Not-e-Forever",
       "folder": "ForgetMeNot",
       "title": "Forget-Me-Not(e) Forever",
       "notes": "Your leveling helper: new spells, profession milestones and recipes, and class quests.",
-      "tag": "v1.0.0",
+      "tag": "v1.0.2",
       "beta": false,
-      "url": "https://github.com/LankyFranky89/Forget-Me-Not-e-Forever/releases/download/v1.0.0/ForgetMeNot-1.0.0-forever.zip"
+      "url": "https://github.com/LankyFranky89/Forget-Me-Not-e-Forever/releases/download/v1.0.2/ForgetMeNot-1.0.2-forever.zip"
     },
     {
       "repo": "LankyFranky89/Glimmer",
