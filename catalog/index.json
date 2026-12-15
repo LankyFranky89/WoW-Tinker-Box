@@ -1,6 +1,6 @@
 {
   "name": "Frank's Pack",
-  "updated": "2026-12-11T04:02:38+00:00",
+  "updated": "2026-12-15T02:40:05+00:00",
   "addons": [
     {
       "repo": "LankyFranky89/AuraForge",
@@ -115,9 +115,9 @@
       "folder": "Postmark",
       "title": "Postmark",
       "notes": "Shows a pending mail icon with total gold incoming from auction house sales (1 hour mail delay).",
-      "tag": "v1.2.2",
+      "tag": "v1.2.3",
       "beta": false,
-      "url": "https://github.com/LankyFranky89/Postmark/releases/download/v1.2.2/Postmark-1.2.2-forever.zip"
+      "url": "https://github.com/LankyFranky89/Postmark/releases/download/v1.2.3/Postmark-1.2.3-forever.zip"
     },
     {
       "repo": "LankyFranky89/Provisions",
