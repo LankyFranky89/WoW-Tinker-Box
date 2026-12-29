@@ -1,6 +1,6 @@
 {
   "name": "Frank's Pack",
-  "updated": "2026-12-22T19:17:40+00:00",
+  "updated": "2026-12-29T21:35:33+00:00",
   "addons": [
     {
       "repo": "LankyFranky89/AuraForge",
@@ -82,6 +82,15 @@
       "tag": "v1.1.0",
       "beta": false,
       "url": "https://github.com/LankyFranky89/GlowceryList/releases/download/v1.1.0/GlowceryList-1.1.0-forever.zip"
+    },
+    {
+      "repo": "LankyFranky89/HoTFlash",
+      "folder": "HoTFlash",
+      "title": "HoT Flash",
+      "notes": "Frames glow green while your heal over time is on them, and pulse faster and faster before it runs out. /hotflash",
+      "tag": "v1.0.0",
+      "beta": false,
+      "url": "https://github.com/LankyFranky89/HoTFlash/releases/download/v1.0.0/HoTFlash-1.0.0-forever.zip"
     },
     {
       "repo": "LankyFranky89/Lingua",
