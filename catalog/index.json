@@ -1,6 +1,6 @@
 {
   "name": "Frank's Pack",
-  "updated": "2026-12-30T08:20:27+00:00",
+  "updated": "2026-12-30T12:32:32+00:00",
   "addons": [
     {
       "repo": "LankyFranky89/AuraForge",
@@ -87,10 +87,10 @@
       "repo": "LankyFranky89/HoTFlash",
       "folder": "HoTFlash",
       "title": "HoT Flash",
-      "notes": "Frames glow green while your heal over time is on them, and pulse faster and faster before it runs out. /hotflash",
-      "tag": "v1.1.0",
+      "notes": "Shows your heals over time on unit frames: an icon with the seconds left, and a green glow that pulses before it runs out. /hotflash",
+      "tag": "v1.2.0",
       "beta": false,
-      "url": "https://github.com/LankyFranky89/HoTFlash/releases/download/v1.1.0/HoTFlash-1.1.0-forever.zip"
+      "url": "https://github.com/LankyFranky89/HoTFlash/releases/download/v1.2.0/HoTFlash-1.2.0-forever.zip"
     },
     {
       "repo": "LankyFranky89/Lingua",
